@@ -1,0 +1,5 @@
+{
+  "name": "Time Machine Simulator",
+  "description": "A React-based time machine simulator that allows users to virtually travel to the past or future with distinct visual themes and congratulatory messages.",
+  "requestFramePermissions": []
+}
